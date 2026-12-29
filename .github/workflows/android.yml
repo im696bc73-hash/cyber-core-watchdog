@@ -1,3 +1,4 @@
+
 name: Build CYBER CORE Watchdog APK
 
 on:
@@ -24,15 +25,15 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - - name: Build APK
-  run: |
-    echo "Checking root build.gradle.kts:"
-    cat build.gradle.kts
-    echo "Checking settings.gradle.kts:"
-    cat settings.gradle.kts
-    echo "Gradle version:"
-    gradle --version
-    gradle assembleDebug --stacktrace
+      - name: Diagnose and Build APK
+        run: |
+          echo "Checking root build.gradle.kts:"
+          cat build.gradle.kts
+          echo "Checking settings.gradle.kts:"
+          cat settings.gradle.kts
+          echo "Gradle version:"
+          gradle --version
+          gradle assembleDebug --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
