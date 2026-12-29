@@ -1,10 +1,4 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CYBER CORE Watchdog</string>
-    <string name="app_description">AI Editorial Intelligence &amp; Quality Control</string>
-    <string name="status_idle">IDLE</string>
-    <string name="status_running">IN_PROGRESS</string>
-    <string name="status_blocked">BLOCKED</string>
-    <string name="status_ready">READY_FOR_RELEASE</string>
 </resources>
